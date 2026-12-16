@@ -1,0 +1,84 @@
+{
+ "hotelName": "Orbit Meridian Leisure and Suites",
+ "images": {
+  "background": "home/0cc760f54abd6593.png",
+  "logo": "home/336e5feace5d7c98.png",
+  "heroPlate": "home/0adcbd0b6565c531.png",
+  "heroDrink": "home/00314d71a08f9511.png",
+  "iconStrip": "home/97e9b968c034b7a3.png",
+  "barPhoto": "home/58834bab6c42776c.png"
+ },
+ "home": {
+  "kicker": "GOOD FOOD. GREAT DRINKS. BETTER COMPANY",
+  "title": "KITCHEN & DRINKS",
+  "script": "Menu",
+  "tagline": "Delicious meals. Premium drinks. Always a great experience.",
+  "foodButton": "VIEW FOOD MENU",
+  "drinksButton": "VIEW DRINKS MENU",
+  "strip": [
+   "FOOD",
+   "DRINKS",
+   "GOOD TIMES"
+  ],
+  "cardLines": [
+   [
+    "GREAT",
+    " DRINKS"
+   ],
+   [
+    "FRESH",
+    " FLAVOURS"
+   ],
+   [
+    "WARM ",
+    "HOSPITALITY"
+   ]
+  ],
+  "quote": "“Great food brings people together. Great drinks keep them there.”",
+  "cardButton": "VIEW MENU"
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "to": "/"
+  },
+  {
+   "label": "Food Menu",
+   "to": "/food"
+  },
+  {
+   "label": "Drinks Menu",
+   "to": "/drinks"
+  },
+  {
+   "label": "About Orbit",
+   "to": "/#about"
+  },
+  {
+   "label": "Find Us",
+   "to": "/#find-us"
+  },
+  {
+   "label": "Contact Us",
+   "to": "/#contact"
+  }
+ ],
+ "about": {
+  "title": "ABOUT ORBIT",
+  "text": ""
+ },
+ "findUs": {
+  "title": "FIND US",
+  "address": "",
+  "mapUrl": "",
+  "hours": ""
+ },
+ "contact": {
+  "title": "CONTACT US",
+  "phone": "",
+  "whatsapp": "",
+  "email": "",
+  "instagram": ""
+ },
+ "emptyText": "Details coming soon."
+}

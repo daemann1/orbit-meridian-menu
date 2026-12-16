@@ -1,0 +1,455 @@
+{
+ "title": "DRINKS MENU",
+ "subtitle": "Refreshing drinks. Bold flavours. Made for every mood.",
+ "otherMenu": {
+  "label": "FOOD MENU",
+  "to": "/food"
+ },
+ "chips": [
+  [
+   "all",
+   "All"
+  ],
+  [
+   "wine",
+   "Wine & Champagne"
+  ],
+  [
+   "spirits",
+   "Spirit"
+  ],
+  [
+   "soft",
+   "Soft & Bitters"
+  ],
+  [
+   "energy",
+   "Energy Drink"
+  ],
+  [
+   "beer",
+   "Beer"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "wine",
+   "title": "WINE & CHAMPAGNE",
+   "description": "",
+   "items": [
+    {
+     "name": "CK Mondavi",
+     "description": "White Zinfandel, California. Fruity & Fresh",
+     "price": "₦50,000",
+     "image": "drinks/6b576a24efff545c.png"
+    },
+    {
+     "name": "Luc Belaire Rosé",
+     "description": "Sparkling Wine",
+     "price": "₦120,000",
+     "image": "drinks/88b29a24cd488750.png"
+    },
+    {
+     "name": "Moët & Chandon",
+     "description": "Champagne",
+     "price": "₦150,000",
+     "image": "drinks/3f063256b7b30773.png"
+    },
+    {
+     "name": "Scandi Frizzente",
+     "description": "Moscato & Blueberry Wine Specialty",
+     "price": "₦30,000",
+     "image": "drinks/5732f2345560d835.png"
+    },
+    {
+     "name": "Frontera Merlot",
+     "description": "Chilean Wine",
+     "price": "₦30,000",
+     "image": "drinks/4d321f4efd337c5a.png"
+    },
+    {
+     "name": "Jacob's Creek Classic",
+     "description": "Chill WineMakers",
+     "price": "₦30,000",
+     "image": "drinks/d5786e5d1b9d8821.png"
+    },
+    {
+     "name": "Jacob's Creek Moscato",
+     "description": "Grapefruit Sweetness",
+     "price": "₦30,000",
+     "image": "drinks/2f4fc148b19a625c.png"
+    },
+    {
+     "name": "Carlo Rossi CS",
+     "description": "Grape Wine Flavors",
+     "price": "₦15,000",
+     "image": "drinks/6487a9756455a017.png"
+    },
+    {
+     "name": "Frontera Pinot Noir",
+     "description": "Chilean Wine",
+     "price": "₦30,000",
+     "image": "drinks/5ccd99f10b5faf50.png"
+    },
+    {
+     "name": "Rose Haven RW",
+     "description": "Rosé Wine, California",
+     "price": "₦30,000",
+     "image": "drinks/b1f8bf48fff1cccb.png"
+    },
+    {
+     "name": "Frontera After Mid",
+     "description": "Rosé Wine, California",
+     "price": "₦30,000",
+     "image": "drinks/6efd805b51b14d16.png"
+    },
+    {
+     "name": "Luccio Berry Moscato",
+     "description": "Semi-Sweet",
+     "price": "₦10,000",
+     "image": "drinks/41c575752a4a7254.png"
+    },
+    {
+     "name": "Fish Eye Pinot Grigio",
+     "description": "Korean Wine",
+     "price": "------",
+     "image": "drinks/a44aae82dd0e7c56.png"
+    }
+   ]
+  },
+  {
+   "id": "spirits",
+   "title": "SPIRITS",
+   "description": "",
+   "items": [
+    {
+     "name": "Rémy Martins V.S.",
+     "description": "Cognac Champagne",
+     "price": "₦180,000",
+     "image": "drinks/90dec2bb22434ce1.png"
+    },
+    {
+     "name": "Rondiaz S. Apple",
+     "description": "Caribbean Rum Flavour",
+     "price": "₦10,000",
+     "image": "drinks/6cca27a9339007e1.png"
+    },
+    {
+     "name": "Absolute Vodka",
+     "description": "Swedish Water",
+     "price": "₦30,000",
+     "image": "drinks/08fb155170bc6242.png"
+    },
+    {
+     "name": "Effen Green Apple",
+     "description": "Flavoured Vodka",
+     "price": "₦45,000",
+     "image": "drinks/a4fc9e1fffec1211.png"
+    },
+    {
+     "name": "EffenBlack Cherry",
+     "description": "Vanilla Flavoured Vodka",
+     "price": "₦30,000",
+     "image": "drinks/7e71a28c6b99faf0.png"
+    },
+    {
+     "name": "Hennessy VS",
+     "description": "Cognac",
+     "price": "₦100,000",
+     "image": "drinks/069ef15f53044cbb.png"
+    },
+    {
+     "name": "Hennessy V.S.O.P",
+     "description": "Harmonious Cognac",
+     "price": "₦170,000",
+     "image": "drinks/103c89d185c298b7.png"
+    },
+    {
+     "name": "Martell VS",
+     "description": "Smooth Cognac",
+     "price": "₦70,000",
+     "image": "drinks/ed04abd00d945e3c.png"
+    },
+    {
+     "name": "Martell Blue Swift",
+     "description": "Spirit Drink",
+     "price": "₦140,000",
+     "image": "drinks/a79f656e65c71421.png"
+    },
+    {
+     "name": "Casamigos",
+     "description": "Agave Azul",
+     "price": "₦300,000",
+     "image": "drinks/022704239a528529.png"
+    },
+    {
+     "name": "Don Julio Blanco",
+     "description": "Finest Blue Agave",
+     "price": "₦250,000",
+     "image": "drinks/1a7f4abba2e2c868.png"
+    },
+    {
+     "name": "Sierra Tequila",
+     "description": "Blanco Silver Azul",
+     "price": "₦30,000",
+     "image": "drinks/6088701a22ce9650.png"
+    },
+    {
+     "name": "Sierra Teq. Gold",
+     "description": "Reposado Tequila",
+     "price": "₦30,000",
+     "image": "drinks/3c2d034ffa27a495.png"
+    },
+    {
+     "name": "Olmeca Tequila",
+     "description": "Reposado Tequila",
+     "price": "₦40,000",
+     "image": "drinks/6209fd38e23e8eef.png"
+    },
+    {
+     "name": "Camino Real",
+     "description": "Blanco Tequila",
+     "price": "₦50,000",
+     "image": "drinks/f8a748142d09bc33.png"
+    },
+    {
+     "name": "Jack Daniel's",
+     "description": "Tennessee Mash",
+     "price": "₦40,000",
+     "image": "drinks/0df3072c72378e46.png"
+    },
+    {
+     "name": "Royal Circle 200ml",
+     "description": "Blended Whisky",
+     "price": "₦5,000",
+     "image": "drinks/8aea4f8499d66792.png"
+    },
+    {
+     "name": "Magic Moments",
+     "description": "Vodka",
+     "price": "₦20,000",
+     "image": "drinks/d26e16cb12b50172.png"
+    },
+    {
+     "name": "Campari",
+     "description": "Vodka",
+     "price": "₦30,000",
+     "image": "drinks/2594d8ffa9396c75.png"
+    },
+    {
+     "name": "Svedka",
+     "description": "Vodka",
+     "price": "₦30,000",
+     "image": "drinks/1c71654c67f4ac6f.png"
+    },
+    {
+     "name": "Jameson Green",
+     "description": "VodkIrish Whiskey",
+     "price": "₦30,000",
+     "image": "drinks/52b93ef0225b6f92.png"
+    },
+    {
+     "name": "Gordons",
+     "description": "Orange Sunnet",
+     "price": "₦15,000",
+     "image": "drinks/845bb304352441d1.png"
+    },
+    {
+     "name": "Bullet",
+     "description": "Mixed Vodka",
+     "price": "₦3,000",
+     "image": "drinks/a746e4a243f107fe.png"
+    }
+   ]
+  },
+  {
+   "id": "soft",
+   "title": "SOFT & BITTERS",
+   "description": "",
+   "items": [
+    {
+     "name": "Eva Water",
+     "description": "Premium Table Water",
+     "price": "₦700",
+     "image": "drinks/80f7cd7e8f3941ce.png"
+    },
+    {
+     "name": "CHi Active",
+     "description": "Orange Juice",
+     "price": "₦2,500",
+     "image": "drinks/702b732d613e56dc.png"
+    },
+    {
+     "name": "Chi Exotic",
+     "description": "Pineaple Juice",
+     "price": "₦2,500",
+     "image": "drinks/8de386f5e5d3c32a.png"
+    },
+    {
+     "name": "Hollandia Yoghurt",
+     "description": "Plain Sweetened",
+     "price": "₦3,000",
+     "image": "drinks/9b090821014c7b81.png"
+    },
+    {
+     "name": "Malta - Guinness",
+     "description": "Non-Alcohol",
+     "price": "₦1,500",
+     "image": "drinks/8546aed56e877b64.png"
+    },
+    {
+     "name": "Coca Cola",
+     "description": "Classic Taste",
+     "price": "₦1,000",
+     "image": "drinks/b29635de99628f4b.png"
+    },
+    {
+     "name": "Fanta",
+     "description": "Orange Flavour",
+     "price": "₦1,000",
+     "image": "drinks/15a0a4ac7c2ffb96.png"
+    },
+    {
+     "name": "Fayrouz",
+     "description": "Pineapple Flavour",
+     "price": "₦1,000",
+     "image": "drinks/63a11f365c07893b.png"
+    },
+    {
+     "name": "Amstel Malt",
+     "description": "Non-Alcoholic",
+     "price": "₦1,500",
+     "image": "drinks/160fff733f5993cb.png"
+    },
+    {
+     "name": "Sprite",
+     "description": "Lemon Lime Flavour",
+     "price": "₦1,000",
+     "image": "drinks/9a62f0280b9ef06d.png"
+    },
+    {
+     "name": "Campari",
+     "description": "Lemon Lime Flavour",
+     "price": "₦45,000",
+     "image": "drinks/2594d8ffa9396c75.png"
+    },
+    {
+     "name": "Orijin Bitters pet",
+     "description": "Lemon Lime Flavour",
+     "price": "₦2,000",
+     "image": "drinks/98a850cb54d1083b.png"
+    },
+    {
+     "name": "Action Bitters pet",
+     "description": "Lemon Lime Flavour",
+     "price": "₦1,500",
+     "image": "drinks/1abbc686d047a5bc.png"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "ENERGY DRINKS",
+   "description": "",
+   "items": [
+    {
+     "name": "Mega Monster",
+     "description": "Strong Energy Boost",
+     "price": "₦2,000",
+     "image": "drinks/3ab24246dd7ba792.png"
+    },
+    {
+     "name": "Power Horse",
+     "description": "Ref. Instant Energy",
+     "price": "₦2,500",
+     "image": "drinks/6c1db679920cae1e.png"
+    },
+    {
+     "name": "Red Bull",
+     "description": "Classic Energy Boost",
+     "price": "₦2,500",
+     "image": "drinks/c6a1a0e92eca64af.png"
+    },
+    {
+     "name": "Climax",
+     "description": "Herbal Energy Drinks",
+     "price": "₦2,000",
+     "image": "drinks/daef5bbb55ccc687.png"
+    }
+   ]
+  },
+  {
+   "id": "beer",
+   "title": "BEER",
+   "description": "",
+   "items": [
+    {
+     "name": "Goldberg",
+     "description": "Strong Energy Boost",
+     "price": "₦1,500",
+     "image": "drinks/efbb84e2835d227f.png"
+    },
+    {
+     "name": "Trophy",
+     "description": "Crisp Refreshing Lager",
+     "price": "₦1,500",
+     "image": "drinks/d869e29405475240.png"
+    },
+    {
+     "name": "Big Stout",
+     "description": "Rich Dark Stout",
+     "price": "₦2,000",
+     "image": "drinks/45fcdf9f5731e7e7.png"
+    },
+    {
+     "name": "Heineken 45CL",
+     "description": "Crisp Premium Lager",
+     "price": "₦2,000",
+     "image": "drinks/58b94e07f89f95b3.png"
+    },
+    {
+     "name": "Desperado",
+     "description": "Tequila Flavoured Beer",
+     "price": "₦1,500",
+     "image": "drinks/2c915d2120180537.png"
+    },
+    {
+     "name": "Flying Fish",
+     "description": "Light Flavoured Beer",
+     "price": "₦1,500",
+     "image": "drinks/a1eef71da4406577.png"
+    },
+    {
+     "name": "Gulder",
+     "description": "Smooth Strong Lager",
+     "price": "₦2,000",
+     "image": "drinks/0a7413ecada6d3af.png"
+    },
+    {
+     "name": "Star Lager",
+     "description": "Classic Nigerian Lager",
+     "price": "₦2,000",
+     "image": "drinks/39f6a127512abc88.png"
+    },
+    {
+     "name": "Small Stout",
+     "description": "Rich Dark Stout",
+     "price": "₦1,500",
+     "image": "drinks/0d2af9aa50046eba.png"
+    },
+    {
+     "name": "33 Export Lager",
+     "description": "Pale Crisp Taste",
+     "price": "₦1,500",
+     "image": "drinks/398b7666491333f6.png"
+    },
+    {
+     "name": "Heineken Can",
+     "description": "premium Crisp Taste",
+     "price": "₦1,500",
+     "image": "drinks/76c3e322f1b2d64b.png"
+    }
+   ]
+  }
+ ]
+}

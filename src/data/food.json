@@ -1,0 +1,245 @@
+{
+ "title": "FOOD MENU",
+ "subtitle": "Freshly prepared. Rich in flavour. Made for every taste.",
+ "otherMenu": {
+  "label": "DRINKS MENU",
+  "to": "/drinks"
+ },
+ "chips": [
+  [
+   "all",
+   "All"
+  ],
+  [
+   "soups",
+   "Soups & Swallows"
+  ],
+  [
+   "rice",
+   "Rice & Meals"
+  ],
+  [
+   "breakfast",
+   "Local Breakfast"
+  ],
+  [
+   "noodles",
+   "Noodles & Sides"
+  ],
+  [
+   "pepper",
+   "Pepper Soup"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "rice",
+   "title": "RICE & MEALS",
+   "description": "Classic meals, unforgettable taste.",
+   "items": [
+    {
+     "name": "White Rice & Beef",
+     "description": "Steamed white rice with beef stew",
+     "price": "₦10,000",
+     "image": "food/d89a8775883054fb.png"
+    },
+    {
+     "name": "White Rice, Turkey, Chicken or Fish",
+     "description": "Steamed rice & stew",
+     "price": "₦10,000",
+     "image": "food/c544730d37da1fef.png"
+    },
+    {
+     "name": "Jollof Rice & Beef or Gizzard",
+     "description": "Steamed Jollof rice",
+     "price": "₦9,000",
+     "image": "food/3ec7d55933a83abc.png"
+    },
+    {
+     "name": "Jollof Rice, Turkey, Chicken or Fish",
+     "description": "Nigerian Style jollof rice",
+     "price": "₦10,000",
+     "image": "food/c0eb0ab15f2287cc.png"
+    }
+   ]
+  },
+  {
+   "id": "soups",
+   "title": "SOUPS & SWALLOWS",
+   "description": "Traditional taste soups & swallows.",
+   "items": [
+    {
+     "name": "Egusi Soup with Beef, Chicken or Turkey",
+     "description": "Served with Eba, Semo",
+     "price": "₦10,000",
+     "image": "food/9c2b79d527c073d2.png"
+    },
+    {
+     "name": "Egusi Soup with Beef, Chicken or Turkey",
+     "description": "Served with Poundo",
+     "price": "₦12,000",
+     "image": "food/863a3ec15fe15995.png"
+    },
+    {
+     "name": "Efo Riro with Beef, Chicken or Turkey",
+     "description": "Served with Eba, Semo",
+     "price": "₦10,000",
+     "image": "food/9d9390dab2816aef.png"
+    },
+    {
+     "name": "Efo Riro with Beef, Chicken or Turkey",
+     "description": "Served with Poundo",
+     "price": "₦12,000",
+     "image": "food/3d8ce47f130d4974.png"
+    },
+    {
+     "name": "Ogbono Soup with Beef, Chicken or Turkey",
+     "description": "Served with Eba, Semo",
+     "price": "₦10,000",
+     "image": "food/3c849577bc0326c3.png"
+    },
+    {
+     "name": "Ogbono Soup with Beef, Chicken or Turkey",
+     "description": "Served with Poundo",
+     "price": "₦12,000",
+     "image": "food/10c122690d6497fa.png"
+    },
+    {
+     "name": "Oha Soup with Beef, Chicken or Turkey",
+     "description": "Served with Eba, Semo",
+     "price": "₦10,000",
+     "image": "food/3afdd08855d9fb6d.png"
+    },
+    {
+     "name": "Oha Soup with Beef, Chicken or Turkey",
+     "description": "Served with Poundo",
+     "price": "₦12,000",
+     "image": "food/0f7bda9e946514dc.png"
+    },
+    {
+     "name": "Afang with Beef, Chicken or Turkey",
+     "description": "Served with Poundo, Eba or Semo",
+     "price": "₦12,000",
+     "image": "food/db62e711245bc9f0.png"
+    },
+    {
+     "name": "Edikang Ikong",
+     "description": "Served with Poundo, Eba or Semo",
+     "price": "₦12,000",
+     "image": "food/f122c715b6eb86ee.png"
+    }
+   ]
+  },
+  {
+   "id": "noodles",
+   "title": "NOODLES & SIDES",
+   "description": "Unforgettable flavour.",
+   "items": [
+    {
+     "name": "Noodles and Egg",
+     "description": "Served with veggies",
+     "price": "₦5,000",
+     "image": "food/1eca1caccadb0951.png"
+    },
+    {
+     "name": "Noodles & Turkey, Chicken or Fish",
+     "description": "Served with veggies",
+     "price": "₦9,000",
+     "image": "food/9825e20d253779fc.png"
+    },
+    {
+     "name": "Spaghetti & Egg",
+     "description": "Served with veggies",
+     "price": "₦9,000",
+     "image": "food/4dccfc20beaab6e4.png"
+    },
+    {
+     "name": "Spaghetti & Turkey, Chicken or Fish",
+     "description": "Served with veggies",
+     "price": "₦10,000",
+     "image": "food/6318f515a07acceb.png"
+    },
+    {
+     "name": "Chicken Wings and Chips",
+     "description": "Potato chips or yam",
+     "price": "₦9,000",
+     "image": "food/31c5ea7a44973a36.png"
+    },
+    {
+     "name": "Chicken and Chips",
+     "description": "Potato chips or yam",
+     "price": "₦8,000",
+     "image": "food/0c39e511a3fb9c81.png"
+    },
+    {
+     "name": "Peppered Chicken or Turkey",
+     "description": "Tossed in pepper sauce",
+     "price": "₦6,000",
+     "image": "food/10f41b3ee839817f.png"
+    },
+    {
+     "name": "Peppered Beef",
+     "description": "Served with pepper sauce",
+     "price": "₦5,000",
+     "image": "food/f05da685d3e2309f.png"
+    },
+    {
+     "name": "Fried Yam and Egg Sauce",
+     "description": "Yam, fries egg sauce",
+     "price": "₦7,000",
+     "image": "food/82d0d8660df38157.png"
+    }
+   ]
+  },
+  {
+   "id": "breakfast",
+   "title": "LOCAL BREAKFAST",
+   "description": "",
+   "items": [
+    {
+     "name": "Oats and Akara",
+     "description": "Oats served with bean fritters (Akara)",
+     "price": "₦5,000",
+     "image": "food/21597865a9fe9087.png"
+    },
+    {
+     "name": "Custard and Akara",
+     "description": "Bean fritters served with custard",
+     "price": "₦5,000",
+     "image": "food/7023fe5dcfe5495f.png"
+    },
+    {
+     "name": "Potatoes and Egg Sauce",
+     "description": "Boiled or Fried",
+     "price": "₦5,000",
+     "image": "food/56e2b0fd56d31b97.png"
+    }
+   ]
+  },
+  {
+   "id": "pepper",
+   "title": "PEPPER SOUP",
+   "description": "Unforgettable flavour.",
+   "items": [
+    {
+     "name": "Catfish Pepper Soup",
+     "description": "Served with veggies",
+     "price": "₦12,000",
+     "image": "food/b2cd38b7bc328237.png"
+    },
+    {
+     "name": "Owere Fish Pepper Soup",
+     "description": "Served with veggies",
+     "price": "₦12,000",
+     "image": "food/5c3e2da1d84b8cb2.png"
+    },
+    {
+     "name": "Chicken & Turkey Pepper Soup",
+     "description": "Served with veggies",
+     "price": "₦7,000",
+     "image": "food/0ae9f17d734983bd.png"
+    }
+   ]
+  }
+ ]
+}
